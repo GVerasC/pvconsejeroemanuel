@@ -876,10 +876,16 @@
             </ul>
         </div>
 
-        <a href="https://pay.hotmart.com/O104497840B?off=aolep5z5&checkoutMode=6" class="cta-btn" target="_blank"
-            rel="noopener">
-            SÍ, QUIERO AGREGAR EMANUEL — $4.90/MES
-        </a>
+        <!-- HOTMART - Sales Funnel Widget -->
+        <!--- sales funnel container --->
+        <div id="hotmart-sales-funnel"></div>
+
+        <!--- script load and setup --->
+        <script src="https://checkout.hotmart.com/lib/hotmart-checkout-elements.js"></script>
+        <script>
+            checkoutElements.init('salesFunnel').mount('#hotmart-sales-funnel')
+        </script>
+        <!-- HOTMART - Sales Funnel Widget -->
 
         <a href="#" class="cta-skip">No gracias, quiero ir directo a mi programa</a>
 
